@@ -1,2 +1,2 @@
-# Name : Mohammed Hassan
-# Department : ECE
+# Name : Hariharan
+# Department : IT
