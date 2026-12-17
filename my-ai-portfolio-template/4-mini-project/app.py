@@ -16,7 +16,7 @@ from groq import APIError, Groq
 
 APP_DIR = Path(__file__).resolve().parent
 PROMPT_PATH = APP_DIR / "prompts" / "call_review.txt"
-MODEL_NAME = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL_NAME = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 REQUIRED_COLUMNS = {
     "call_id",
     "agent_id",
